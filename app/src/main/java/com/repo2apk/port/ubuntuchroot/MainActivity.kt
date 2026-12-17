@@ -91,7 +91,7 @@ fun UbuntuChrootApp() {
                         addLog("Starting chroot container with namespace isolation...")
                     },
                     enabled = !isRunning,
-                    modifier = Modifier.weight(1)
+                    modifier = Modifier.weight(1f)
                 ) {
                     Icon(Icons.Default.PlayArrow, contentDescription = null)
                     Spacer(modifier = Modifier.width(4.dp))
@@ -104,7 +104,7 @@ fun UbuntuChrootApp() {
                     },
                     enabled = isRunning,
                     colors = ButtonDefaults.buttonColors(containerColor = MaterialTheme.colorScheme.error),
-                    modifier = Modifier.weight(1)
+                    modifier = Modifier.weight(1f)
                 ) {
                     Icon(Icons.Default.Close, contentDescription = null)
                     Spacer(modifier = Modifier.width(4.dp))
